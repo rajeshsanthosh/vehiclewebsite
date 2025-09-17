@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image with Text Overlay</title>
+  <style>
+    {
+    .image-container {
+      position: relative;
+      width: 300px;
+      margin: 20px auto;
+      padding: 10px; /* inset spacing */
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      background: #fff;
+    }
+
+    .image-container img {
+      width: 100%;
+      display: block;
+      border-radius: 8px;
+    }
+
+    .top-text {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .summary {
+      margin-top: 10px;
+      font-size: 15px;
+      color: #333;
+      text-align: center;
+    }
+}
+  </style>
+</head>
+<body>
+
+  <div class="image-container">
+    <div class="top-text">Sunset View</div>
+    <img src="https://via.placeholder.com/300x200" alt="A scenic sunset">
+    <div class="summary">A breathtaking sunset over the mountains, casting a warm golden hue.</div>
+  </div>
+
+</body>
+</html>
